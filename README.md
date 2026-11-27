@@ -282,6 +282,11 @@ Your credentials are treated with the highest security standards:
 
 ---
 
+<img width="528" height="502" alt="image" src="https://github.com/user-attachments/assets/757142a9-fc29-4e64-a261-1c2fba26cc6a" />
+<img width="531" height="492" alt="image" src="https://github.com/user-attachments/assets/d6f627ff-1022-4a2f-a160-b6743c44759b" />
+
+
+
 ## Troubleshooting & FAQs
 
 #### Q: The login does not trigger automatically on Wi-Fi connection.
