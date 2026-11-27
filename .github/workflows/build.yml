@@ -23,7 +23,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt nuitka
 
-      - name: Build Windows Executable
+      - name: Build Windows Standalone Application
         run: |
           cd Windows
           .\build_nuitka.bat
@@ -37,12 +37,6 @@ jobs:
           }
           & $iscc Windows\Setup\setup.iss
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-
-      - name: Upload Windows Executable Artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: CampusWifiLogin-Windows-Exe
-          path: Windows/CampusWifiLogin.exe
 
       - name: Upload Windows Installer Artifact
         uses: actions/upload-artifact@v4

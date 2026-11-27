@@ -75,6 +75,8 @@ def _get_compiled_exe_path():
         os.environ.get("NUITKA_ONEFILE_BINARY"),
         sys.argv[0] if sys.argv else None,
     ]
+    if _is_compiled():
+        candidates.append(sys.executable)
     for cand in candidates:
         if not cand:
             continue

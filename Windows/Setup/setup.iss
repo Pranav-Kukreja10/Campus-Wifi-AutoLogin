@@ -20,10 +20,8 @@ VersionInfoVersion=1.0.0.0
 VersionInfoProductName=Campus Wi-Fi Auto-Login
 
 [Files]
-Source: "..\CampusWifiLogin.exe"; DestDir: "{app}"; Flags: ignoreversion
+Source: "..\captive_portal_login.dist\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "..\..\LICENSE.txt"; DestDir: "{app}"; Flags: ignoreversion
-Source: "..\app_icon.ico"; DestDir: "{app}"; Flags: ignoreversion
-Source: "..\app_icon.png"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
 Name: "{userprograms}\Campus Wi-Fi Settings"; Filename: "{app}\CampusWifiLogin.exe"; Parameters: "--config"; IconFilename: "{app}\app_icon.ico"

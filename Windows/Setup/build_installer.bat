@@ -4,8 +4,8 @@ echo ========================================================
 echo Building Campus Wi-Fi Auto-Login Inno Setup Installer
 echo ========================================================
 
-if not exist "..\CampusWifiLogin.exe" (
-    echo [ERROR] ..\CampusWifiLogin.exe was not found.
+if not exist "..\captive_portal_login.dist\CampusWifiLogin.exe" (
+    echo [ERROR] ..\captive_portal_login.dist\CampusWifiLogin.exe was not found.
     echo Please compile it first using Windows\build_nuitka.bat.
     if not defined CI pause
     exit /b 1

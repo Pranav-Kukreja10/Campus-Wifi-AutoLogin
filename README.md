@@ -122,7 +122,7 @@ CampusLogin/
 ## How to Install & Setup
 
 ### Method 1: Setup Wizard Installer (Recommended)
-1. Download **`CampusWifiLogin-Setup.exe`** from the [Latest Releases](https://github.com/) page.
+1. Download **`CampusWifiLogin-Setup.exe`** from the [Latest Releases](https://github.com/Pranav-Kukreja10/Campus-Wifi-AutoLogin/releases/latest) page.
 2. Run `CampusWifiLogin-Setup.exe`.
    - *Note*: If Windows SmartScreen appears ("Windows protected your PC"), click **More info** -> **Run anyway** (standard for unsigned open-source binaries).
 3. Follow the setup wizard. It will:
@@ -137,8 +137,8 @@ CampusLogin/
 If you have Python 3.8+ installed:
 ```powershell
 # 1. Clone repository
-git clone https://github.com/your-username/CampusLogin.git
-cd CampusLogin
+git clone https://github.com/Pranav-Kukreja10/Campus-Wifi-AutoLogin.git
+cd Campus-Wifi-AutoLogin
 
 # 2. Install dependencies
 pip install -r requirements.txt
@@ -229,9 +229,9 @@ git push origin v1.0.0
 ```
 GitHub Actions will automatically:
 1. Spin up a clean Windows runner.
-2. Compile `CampusWifiLogin.exe` with Nuitka.
+2. Compile the standalone application with Nuitka.
 3. Build the Inno Setup installer wizard (`CampusWifiLogin-Setup.exe`).
-4. Create a new **GitHub Release** and upload both the installer and portable `.exe` as release assets!
+4. Create a new **GitHub Release** and upload `CampusWifiLogin-Setup.exe` as the release asset.
 
 ### 2. Manual Local Compilation & Distribution
 If you prefer building locally:
@@ -263,8 +263,8 @@ Because open-source projects typically do not have \$300+/year EV code signing c
 
 ```powershell
 # Clone the repository
-git clone https://github.com/your-username/CampusLogin.git
-cd CampusLogin
+git clone https://github.com/Pranav-Kukreja10/Campus-Wifi-AutoLogin.git
+cd Campus-Wifi-AutoLogin
 
 # Install Python requirements
 pip install -r requirements.txt
